@@ -1,0 +1,12 @@
+python-dotenv
+fastapi
+uvicorn
+pydantic_ai
+python-multipart 
+pandas
+numpy 
+openpyxl 
+pydantic 
+pydantic-settings 
+httpx 
+openai
